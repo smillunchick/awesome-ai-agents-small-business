@@ -89,13 +89,14 @@ AI agents for prospecting, outreach, and lead nurturing.
 
 Build AI automations without writing code.
 
-- [Make (Integromat)](https://www.make.com/) — Visual automation platform. Connect apps and build AI workflows with drag-and-drop.
-- [n8n](https://github.com/n8n-io/n8n) — Open-source workflow automation. Self-hostable with AI agent capabilities.
-- [Zapier](https://zapier.com/) — Connect 6,000+ apps with automated workflows. AI features for natural language automation.
 - [Activepieces](https://github.com/activepieces/activepieces) — Open-source no-code automation. Growing alternative to Zapier.
+- [Make (Integromat)](https://www.make.com/) — Visual automation platform. Connect apps and build AI workflows with drag-and-drop.
+- [MindStudio](https://www.mindstudio.ai/) — Build AI applications and agents with a visual builder. Deploy to web, Slack, or API.
+- [n8n](https://github.com/n8n-io/n8n) — Open-source workflow automation. Self-hostable with AI agent capabilities.
+- [Orkas](https://orkas.ai/?source=gh_smallbusinessagents) — Open-source desktop workspace for defining specialist AI agents in chat and coordinating them around project files, such as turning client notes into a reviewable handoff.
 - [Relevance AI](https://relevanceai.com/) — Build and deploy AI agents and tools without code. Agent-first approach.
 - [Stack AI](https://www.stack-ai.com/) — No-code platform for building AI applications and agents.
-- [MindStudio](https://www.mindstudio.ai/) — Build AI applications and agents with a visual builder. Deploy to web, Slack, or API.
+- [Zapier](https://zapier.com/) — Connect 6,000+ apps with automated workflows. AI features for natural language automation.
 
 ## Industry-Specific Solutions
 

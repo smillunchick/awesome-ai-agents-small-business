@@ -81,6 +81,7 @@ AI agents for prospecting, outreach, and lead nurturing.
 - [Clay](https://www.clay.com/) — Data enrichment and outreach automation. Build AI-powered prospecting workflows.
 - [Instantly](https://instantly.ai/) — Cold email platform with AI personalization. Unlimited email accounts and warmup.
 - [Lemlist](https://www.lemlist.com/) — Multichannel outreach with AI-generated personalization. Email, LinkedIn, phone.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Reply.io](https://reply.io/) — AI sales engagement platform. Multichannel sequences with AI-written messages.
 - [Lavender](https://www.lavender.ai/) — AI email coach that helps write better sales emails in real-time.
 - [Salesforge](https://www.salesforge.ai/) — AI-powered cold email at scale. Generates unique emails for each prospect.

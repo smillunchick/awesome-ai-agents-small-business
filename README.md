@@ -150,6 +150,7 @@ Guides, tutorials, and courses for understanding and implementing AI agents.
 - [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Anthropic's guide to building reliable AI agents. Covers patterns and best practices.
 - [LangChain Agent Documentation](https://python.langchain.com/docs/concepts/agents/) — Technical documentation for building agents with LangChain.
 - [Microsoft AutoGen Getting Started](https://microsoft.github.io/autogen/) — Tutorial for building multi-agent systems with AutoGen.
+- [Product visual approval for a small shop (Chinese)](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-studio-poster-workflow) — Worked example for briefing an AI-created poster from one product photo and checking copy and print layout with the owner.
 
 ### Courses
 

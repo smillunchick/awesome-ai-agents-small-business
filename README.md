@@ -66,6 +66,7 @@ AI-powered scheduling and appointment management.
 Tools for AI-powered customer interaction across channels.
 
 - [Intercom Fin](https://www.intercom.com/fin) — AI customer service agent built on GPT-4. Resolves support questions from your knowledge base.
+  - [FeedLog](https://feedlog.ai/) - Open-source AI customer support platform that answers questions inside your product, hands unresolved chats to a shared inbox, and captures feature requests from support conversations. Available as a hosted service or self-hosted.
 - [Drift](https://www.drift.com/) — Conversational AI for B2B. Chatbots that qualify leads and book meetings.
 - [Tidio](https://www.tidio.com/) — AI chatbot + live chat for e-commerce and small business. Lyro AI agent included.
 - [Freshdesk Freddy AI](https://www.freshworks.com/freshdesk/) — AI-powered customer support agent. Auto-resolves tickets and suggests responses.

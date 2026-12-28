@@ -137,6 +137,7 @@ Understanding what AI agents actually cost for small businesses.
 
 - [How Much Does an AI Agent Cost in 2026?](https://getmilo.dev/blog/how-much-does-ai-agent-cost) — Complete cost breakdown: upfront build, monthly running costs, hidden fees, and total cost of ownership across DIY, SaaS, agency, and one-time build approaches.
 - [AI Agent ROI Calculator](https://getmilo.dev/calculator) — Free calculator. Enter your industry and current costs to see potential savings.
+- [SmartBizCalc](https://smartbizcalc.com) — 347 free calculators for small businesses: startup costs, break-even, payroll, contractor pricing, and 30+ legal/tax tools including LLC, S-corp, and business licensing costs.
 - [Anthropic Pricing](https://www.anthropic.com/pricing) — Claude API pricing. Most AI agents use Claude Sonnet ($3/M input tokens) or Haiku for cost optimization.
 - [OpenAI Pricing](https://openai.com/pricing) — GPT-4o and GPT-4 pricing for agent workloads.
 

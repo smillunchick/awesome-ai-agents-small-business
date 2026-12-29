@@ -150,6 +150,7 @@ Guides, tutorials, and courses for understanding and implementing AI agents.
 - [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Anthropic's guide to building reliable AI agents. Covers patterns and best practices.
 - [LangChain Agent Documentation](https://python.langchain.com/docs/concepts/agents/) — Technical documentation for building agents with LangChain.
 - [Microsoft AutoGen Getting Started](https://microsoft.github.io/autogen/) — Tutorial for building multi-agent systems with AutoGen.
+- [NeoMundi Agentic Mission Observatory](https://station.neomundi.org/agentic-mission-001.html?lang=en) — Follow an n8n agent through a public experiment and inspect what was recorded when it used a tool.
 
 ### Courses
 

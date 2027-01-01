@@ -146,6 +146,7 @@ Guides, tutorials, and courses for understanding and implementing AI agents.
 
 ### Guides
 
+- [AI Tools for Small Business](https://github.com/Duffey234/awesome-ai-tools-for-small-business) — Curated collection of AI tools and automation platforms for small businesses, organized by business task to help owners choose tools.
 - [AI Agents for Small Business: What They Actually Do](https://getmilo.dev/blog/ai-agents-small-business-guide) — Practical guide covering real examples from dental, HVAC, legal, and real estate businesses.
 - [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Anthropic's guide to building reliable AI agents. Covers patterns and best practices.
 - [LangChain Agent Documentation](https://python.langchain.com/docs/concepts/agents/) — Technical documentation for building agents with LangChain.
